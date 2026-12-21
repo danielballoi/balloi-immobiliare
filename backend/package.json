@@ -23,7 +23,7 @@
     "jsonwebtoken": "^9.0.3",
     "multer": "^2.4.0",
     "mysql2": "^3.24.4",
-    "papaparse": "^5.4.1"
+    "papaparse": "^5.7.1"
   },
   "devDependencies": {
     "jest": "^30.5.2",
